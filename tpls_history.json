@@ -15,6 +15,90 @@
             "date": "2026-12-13 00:06:08",
             "version": "20261213",
             "comments": "HDTime 每日簽到與流量日誌；需要 cookie 變數。"
+        },
+        "JavBus": {
+            "name": "JavBus",
+            "filename": "templates/javbus.com.har",
+            "date": "2026-12-13 00:41:36",
+            "version": "20261213",
+            "comments": "論壇訪問保號與里程日誌；需要 cookie、uid。"
+        },
+        "CarPT": {
+            "name": "CarPT",
+            "filename": "templates/carpt.net.har",
+            "date": "2026-12-13 06:14:26",
+            "version": "20261213",
+            "comments": "每日簽到、魔力值與流量。需要 cookie。"
+        },
+        "NicePT": {
+            "name": "NicePT",
+            "filename": "templates/nicept.net.har",
+            "date": "2026-12-13 06:14:26",
+            "version": "20261213",
+            "comments": "每日簽到、補簽卡與流量。需要 cookie。"
+        },
+        "PTTime": {
+            "name": "PTTime",
+            "filename": "templates/pttime.org.har",
+            "date": "2026-12-13 06:14:26",
+            "version": "20261213",
+            "comments": "每日簽到、連簽天數與魔力值。需要 cookie、uid。"
+        },
+        "海膽之家": {
+            "name": "海膽之家",
+            "filename": "templates/haidan.cc.har",
+            "date": "2026-12-13 06:14:26",
+            "version": "20261213",
+            "comments": "每日打卡、等級積分與流量。需要 cookie。"
+        },
+        "V2EX": {
+            "name": "V2EX",
+            "filename": "templates/v2ex.com.har",
+            "date": "2026-12-13 06:14:26",
+            "version": "20261213",
+            "comments": "領取每日銅幣，查詢連續登入天數。需要 cookie。"
+        },
+        "司機社": {
+            "name": "司機社",
+            "filename": "templates/xsijishe.com.har",
+            "date": "2026-12-13 06:14:26",
+            "version": "20261213",
+            "comments": "每日簽到、車票餘額與總積分。需要 cookie。可選填 user_agent。"
+        },
+        "South Plus": {
+            "name": "South Plus",
+            "filename": "templates/white-plus.net.har",
+            "date": "2026-12-13 06:14:26",
+            "version": "20261213",
+            "comments": "申請及領取日常、週常任務獎勵，查詢積分。需要 cookie、UA。"
+        },
+        "百度貼吧": {
+            "name": "百度貼吧",
+            "filename": "templates/tieba.baidu.com.har",
+            "date": "2026-12-13 06:14:26",
+            "version": "20261213",
+            "comments": "逐頁簽到已關注的貼吧，統計簽到結果。需要 cookie。"
+        },
+        "MC百科": {
+            "name": "MC百科",
+            "filename": "templates/mcmod.cn.har",
+            "date": "2026-12-13 06:14:26",
+            "version": "20261213",
+            "comments": "每日簽到與知識碎片統計。需要 username、password。可選填 UA。"
+        },
+        "奶泉": {
+            "name": "奶泉",
+            "filename": "templates/naiq.cc.har",
+            "date": "2026-12-13 06:14:26",
+            "version": "20261213",
+            "comments": "登入後簽到並查詢明細。需要 username、password。可選填 UA。"
+        },
+        "科技玩家": {
+            "name": "科技玩家",
+            "filename": "templates/kejiwanjia.net.har",
+            "date": "2026-12-13 06:14:26",
+            "version": "20261213",
+            "comments": "每日簽到、等級與總積分。需要 username、password。"
         }
     }
 }
