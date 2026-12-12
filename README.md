@@ -7,6 +7,7 @@
 | 範本 | 功能 | 所需變數 |
 | --- | --- | --- |
 | [share.cjy.me](templates/share.cjy.me.har) | 每週簽到，已簽到時自動跳過 | `cookie` |
+| [HDTime](templates/hdtime.org.har) | 每日簽到與流量日誌 | `cookie` |
 
 ## 使用方法
 

@@ -1,5 +1,5 @@
 {
-    "version": "20261212",
+    "version": "20261213",
     "har": {
         "share.cjy.me": {
             "name": "share.cjy.me",
@@ -8,6 +8,13 @@
             "date": "2026-12-12 18:59:32",
             "version": "20261212",
             "comments": "每週簽到，已簽到時自動跳過。需要 cookie 變數。"
+        },
+        "HDTime": {
+            "name": "HDTime",
+            "filename": "templates/hdtime.org.har",
+            "date": "2026-12-13 00:06:08",
+            "version": "20261213",
+            "comments": "HDTime 每日簽到與流量日誌；需要 cookie 變數。"
         }
     }
 }
