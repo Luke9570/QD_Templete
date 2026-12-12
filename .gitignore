@@ -1,0 +1,41 @@
+# Private captures, account data and QD instance state
+/local/
+/AGENTS.md
+/docs/maintenance.md
+/docs/github.md
+/logs/
+/data/
+/config.local.*
+*.local.har
+*.local.json
+.env
+.env.*
+!.env.example
+!*.env.example
+cookies.txt
+cookies.json
+*.log
+*.sqlite
+*.sqlite3
+*.db
+*.pem
+*.key
+
+# Python and other local development artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+node_modules/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+*.bak

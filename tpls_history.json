@@ -1,0 +1,13 @@
+{
+    "version": "20261212",
+    "har": {
+        "share.cjy.me": {
+            "name": "share.cjy.me",
+            "author": "Luke9570",
+            "filename": "templates/share.cjy.me.har",
+            "date": "2026-12-12 18:59:32",
+            "version": "20261212",
+            "comments": "每週簽到，已簽到時自動跳過。需要 cookie 變數。"
+        }
+    }
+}

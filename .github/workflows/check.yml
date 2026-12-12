@@ -1,0 +1,24 @@
+name: Check QD templates
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Check templates and index
+        run: python tools/check_templates.py
+      - name: Test checker
+        run: python -m unittest discover -s tests -v
