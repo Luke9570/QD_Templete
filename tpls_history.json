@@ -5,16 +5,16 @@
             "name": "share.cjy.me",
             "author": "Luke9570",
             "filename": "templates/share.cjy.me.har",
-            "date": "2026-12-12 18:59:32",
-            "version": "20261212",
-            "comments": "每週簽到，已簽到時自動跳過。需要 cookie 變數。"
+            "date": "2026-12-13 17:08:38",
+            "version": "20261213",
+            "comments": "每週簽到，已簽到時自動跳過。需要 cookie 變量。"
         },
         "HDTime": {
             "name": "HDTime",
             "filename": "templates/hdtime.org.har",
-            "date": "2026-12-13 00:06:08",
+            "date": "2026-12-13 17:08:38",
             "version": "20261213",
-            "comments": "HDTime 每日簽到與流量日誌；需要 cookie 變數。"
+            "comments": "HDTime 每日簽到與流量日誌；需要 cookie 變量。"
         },
         "JavBus": {
             "name": "JavBus",
@@ -86,10 +86,10 @@
             "version": "20261213",
             "comments": "每日簽到與知識碎片統計。需要 username、password。可選填 UA。"
         },
-        "奶泉": {
-            "name": "奶泉",
+        "奶圈": {
+            "name": "奶圈",
             "filename": "templates/naiq.cc.har",
-            "date": "2026-12-13 06:14:26",
+            "date": "2026-12-13 17:08:38",
             "version": "20261213",
             "comments": "登入後簽到並查詢明細。需要 username、password。可選填 UA。"
         },
