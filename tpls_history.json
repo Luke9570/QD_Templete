@@ -19,9 +19,9 @@
         "JavBus": {
             "name": "JavBus",
             "filename": "templates/javbus.com.har",
-            "date": "2026-12-13 00:41:36",
+            "date": "2026-12-13 17:17:40",
             "version": "20261213",
-            "comments": "論壇訪問保號與里程日誌；需要 cookie、uid。"
+            "comments": "論壇訪問保號與里程日誌；只需 cookie，UID 從登入頁面自動取得。"
         },
         "CarPT": {
             "name": "CarPT",
@@ -40,9 +40,9 @@
         "PTTime": {
             "name": "PTTime",
             "filename": "templates/pttime.org.har",
-            "date": "2026-12-13 06:14:26",
+            "date": "2026-12-13 17:17:40",
             "version": "20261213",
-            "comments": "每日簽到、連簽天數與魔力值。需要 cookie、uid。"
+            "comments": "每日簽到、連簽天數與魔力值。只需 cookie，UID 從登入頁面自動取得。"
         },
         "海膽之家": {
             "name": "海膽之家",
