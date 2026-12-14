@@ -26,8 +26,8 @@
         "CarPT": {
             "name": "CarPT",
             "filename": "templates/carpt.net.har",
-            "date": "2026-12-13 06:14:26",
-            "version": "20261213",
+            "date": "2026-12-14 10:10:55",
+            "version": "20261214",
             "comments": "每日簽到、魔力值與流量。需要 cookie。"
         },
         "NicePT": {
@@ -68,8 +68,8 @@
         "South Plus": {
             "name": "South Plus",
             "filename": "templates/white-plus.net.har",
-            "date": "2026-12-13 06:14:26",
-            "version": "20261213",
+            "date": "2026-12-14 10:10:55",
+            "version": "20261214",
             "comments": "申請及領取日常、週常任務獎勵，查詢積分。需要 cookie、UA。"
         },
         "百度貼吧": {
@@ -89,9 +89,9 @@
         "奶圈": {
             "name": "奶圈",
             "filename": "templates/naiq.cc.har",
-            "date": "2026-12-13 17:08:38",
-            "version": "20261213",
-            "comments": "登入後簽到並查詢明細。需要 username、password。可選填 UA。"
+            "date": "2026-12-14 10:10:55",
+            "version": "20261214",
+            "comments": "登入後簽到，記錄站內暱稱、累計與連續天數、積分及經驗值。需要 username、password。可選填 UA。"
         },
         "科技玩家": {
             "name": "科技玩家",
