@@ -99,6 +99,13 @@
             "date": "2026-12-13 06:14:26",
             "version": "20261213",
             "comments": "每日簽到、等級與總積分。需要 username、password。"
+        },
+        "NodeLoc": {
+            "name": "NodeLoc",
+            "filename": "templates/nodeloc.com.har",
+            "date": "2026-12-14 19:10:35",
+            "version": "20261214",
+            "comments": "新版每日簽到、今日能量與簽到天數。只需 cookie，已簽到時跳過提交。"
         }
     }
 }

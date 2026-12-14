@@ -27,19 +27,19 @@ class SiteLogs(unittest.TestCase):
     def test_carpt_ascii_colons_with_current_header_markup(self):
         body = """<a href="userdetails.php?id=42"><b>Example</b></a>
             <font class='color_bonus'>魔力值 </font>[<a href="mybonus.php">使用</a>]: 654,321.0 <a href="attendance.php">签到</a>
-            <font class="color_ratio">分享率:</font> 2.014 <font class='color_uploaded'>上传量:</font> 766.58 GB
-            <font class='color_downloaded'> 下载量:</font> 380.67 GB <font>当前活动:</font>
-            <p>这是您的第 <b>303</b> 次签到，已连续签到 <b>303</b> 天，本次签到获得 <b>1000</b> 个魔力值。</p>"""
-        expected = {"_name": "Example", "ml": "654,321.0", "sc": "766.58 GB", "xz": "380.67 GB", "fx": "2.014", "qd": "1000", "lxqd": "303"}
+            <font class="color_ratio">分享率:</font> 1.75 <font class='color_uploaded'>上传量:</font> 175.0 GB
+            <font class='color_downloaded'> 下载量:</font> 100.0 GB <font>当前活动:</font>
+            <p>这是您的第 <b>9</b> 次签到，已连续签到 <b>9</b> 天，本次签到获得 <b>25</b> 个魔力值。</p>"""
+        expected = {"_name": "Example", "ml": "654,321.0", "sc": "175.0 GB", "xz": "100.0 GB", "fx": "1.75", "qd": "25", "lxqd": "9"}
         self.assertEqual(extract(self.car[0]["rule"], body), expected)
         self.assertEqual(extract(self.car[0]["rule"], body.replace(":</font>", "：</font>")), expected)
 
     def test_naiquan_uses_account_summary_instead_of_the_reward_table(self):
-        text = "签到领奖励Example累计签到482天 我的积分 21560 我的等级 26380经验值 每日签到奖励 10 20 今日已签到 积分 40 经验值 50 连续签到奖励已连续签到4天 10 20 第1天 20 30 第2天"
+        text = "签到领奖励Example累计签到12天 我的积分 120 我的等级 240经验值 每日签到奖励 10 20 今日已签到 积分 40 经验值 50 连续签到奖励已连续签到3天 10 20 第1天 20 30 第2天"
         body = json.dumps({"状态": "200", "转换后": text}, ensure_ascii=False)
         self.assertEqual(extract(self.nai[-2]["rule"], body), {
             "display_name": "Example",
-            "total_days": "482", "continuous_days": "4", "points": "21560", "experience": "26380",
+            "total_days": "12", "continuous_days": "3", "points": "120", "experience": "240",
         })
         self.assertNotIn("__log__|striptags", self.nai[-1]["request"]["url"])
         self.assertIn("total_days|mandatory", self.nai[-1]["request"]["url"])

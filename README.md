@@ -13,6 +13,7 @@
 | [PTTime](templates/pttime.org.har) | 每日簽到、連簽天數與魔力值 | `cookie` | — |
 | [海膽之家](templates/haidan.cc.har) | 每日打卡、等級積分與流量 | `cookie` | — |
 | [JavBus](templates/javbus.com.har) | 訪問論壇保號並查詢里程 | `cookie` | — |
+| [NodeLoc](templates/nodeloc.com.har) | 新版每日簽到、今日能量與簽到天數 | `cookie` | — |
 | [V2EX](templates/v2ex.com.har) | 領取每日銅幣並查詢連續登入天數 | `cookie` | — |
 | [司機社](templates/xsijishe.com.har) | 每日簽到、車票餘額與總積分 | `cookie` | `user_agent` |
 | [South Plus](templates/white-plus.net.har) | 申請及領取日常、週常任務獎勵，查詢積分 | `cookie`、`UA` | — |
