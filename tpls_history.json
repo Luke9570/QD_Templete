@@ -111,8 +111,8 @@
             "name": "恩山无线论坛",
             "filename": "templates/right.com.cn.har",
             "version": "20261215",
-            "date": "2026-12-15 04:15:49",
-            "comments": "Cookie 登入保號、用戶組與恩山幣查詢。舊簽到接口不可用，無簽到提交。"
+            "date": "2026-12-15 04:38:09",
+            "comments": "使用 Cookie 每日登入領積分，自動取得 UID，查詢用戶組與恩山幣餘額。"
         }
     }
 }
