@@ -13,6 +13,7 @@
 | [PTTime](templates/pttime.org.har) | 每日簽到、連簽天數與魔力值 | `cookie` | — |
 | [海膽之家](templates/haidan.cc.har) | 每日打卡、等級積分與流量 | `cookie` | — |
 | [JavBus](templates/javbus.com.har) | 訪問論壇保號並查詢里程 | `cookie` | — |
+| [恩山無線論壇](templates/right.com.cn.har) | 登入保號、用戶組與恩山幣查詢 | `cookie` | — |
 | [NodeLoc](templates/nodeloc.com.har) | 新版每日簽到、今日能量與簽到天數 | `cookie` | — |
 | [V2EX](templates/v2ex.com.har) | 領取每日銅幣並查詢連續登入天數 | `cookie` | — |
 | [司機社](templates/xsijishe.com.har) | 每日簽到、車票餘額與總積分 | `cookie` | `user_agent` |
@@ -37,3 +38,5 @@
 PTTime、JavBus、司機社和 MC百科會自動取得目前登入帳號的 UID，無須手動填寫。PTTime 與 JavBus 在登入失效或找不到 UID 時會停止，需更新 Cookie 或範本後再執行。
 
 South Plus 使用 `white-plus.net` 的 Cookie，範本會從任務頁取得驗證值。奶圈只會在 `naiq.cc` 列出 `www.naiquan05.com` 時向該站登入。若入口更換網域，需更新範本。
+
+恩山範本執行登入訪問與積分查詢；舊簽到接口已不可用，目前不提交簽到。
